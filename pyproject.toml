@@ -1,0 +1,22 @@
+[project]
+name = "amplifier-module-hooks-decision-context"
+version = "1.0.0"
+description = "Hook to inject recent decisions into session context"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "amplifier-core>=0.1.0",
+]
+
+[project.entry-points."amplifier.modules"]
+hooks-decision-context = "amplifier_module_hooks_decision_context:mount"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
+
+[tool.pyright]
+typeCheckingMode = "basic"
